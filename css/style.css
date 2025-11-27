@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #838383;
+    color: #333;
+}
+
+header {
+    background-color: #693030;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;  
+    width: 100%;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: baseline;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;  
+    display: flex;
+    font-size: 25px;
+    background-color: #8e1c1c;
+    border-radius: 50px;
+    margin: 0;
+    align-items: center;
+}
+
+nav ul li img {
+    width: 50px;    
+    height: 50px;
+    object-fit: contain;
+    z-index: 10;
+  }
+
+section.hero {
+    background-image: url('imagem-de-camisa.jpg');
+    background-size: cover;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+section.hero h2 {
+    color: #fff;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+section.hero p {
+    color: #fff;
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #8e1c1c;
+    padding: 20px;
+    color: #fff;
+    text-align: center;
+}
+
+footer p {
+    font-size: 16px;
+}
+
+.produtos {
+    display: flex;
+    justify-content: space-around;
+    margin: 50px 0;
+    padding: 0 20px;
+}
+
+.produto-card {
+    background-color: #d3d3d3;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.produto-card img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produto-card h3 {
+    font-size: 24px;
+    color:dimgray;
+    margin-top: 15px;
+}
+
+.produto-card p {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+}
+
+.produto-card:hover {
+    transform: translateY(-10px);
+}
+
+.fundo-preto {
+    background-color: #333; 
+    padding: 10px 20px;  
+    display: inline-block;  
+    border-radius: 20px;  
+    text-align: center; 
+}
+
+.espaco {
+    padding-bottom: 20px;
+}
+
+#meio {
+    color: black;
+}
+
+#meio1 {
+    color: black;
+}
+
+#meio2 {
+    color: black;
+}
+
+.logo img {
+    height: 150px;
+    width: auto;
+    display: block;
+}
+
+.logo a {
+    text-decoration: none;
+}
+
+.carrossel-banner {
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .slides {
+    display: flex;
+    transition: transform 0.5s ease;
+  }
+  
+  .slide {
+    min-width: 100%;
+    transition: opacity 1s ease;
+  }
+  
+  .slide img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .rodape {
+    background: #693030;
+    text-align: center;
+    padding: 2px;
+    color: white;
+    font-weight: bold;
+}
+
+.help-container {
+    text-align: center;
+    margin: 40px 0 20px 0;
+}
+
+.help-button {
+    display: inline-block;
+    background-color: #8e1c1c;
+    color: #1D1B1B;
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.help-button:hover {
+    background-color: #d6b563;
+    transform: scale(1.05);
+}
+
+.botao-novidades {
+    background-color: #8e1c1c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao-novidades:hover {
+    background-color: #d6b563;
+}
+
+#lance {
+    font-size: 25px;
+}
+
+.precos-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #6e6e6e;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+.preco-card {
+    background-color: #d9d9d9;
+    padding: 20px;
+    width: 180px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.preco {
+    font-size: 26px;
+    font-family: 'Times New Roman', serif;
+    margin-bottom: 10px;
+}
+
+.btn-carrinho {
+    background-color: #836060;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-carrinho.adicionado {
+    background-color: #4CAF50; 
+    color: white;
+}
+
+.produtos-container {
+    width: 90%;
+    margin: 50px auto;
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 30px;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.produto-card2 {
+    background: #e6e6e6;
+    padding: 20px;
+    border-radius: 25px;
+    text-align: center;
+    font-family: "Times New Roman", serif;
+}
+
+.produto-card2 img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.produto-card2 h3 {
+    font-size: 22px;
+    margin: 15px 0 5px;
+}
+
+.produto-card2 .preco {
+    font-size: 20px;
+    margin: 5px 0 15px;
+    font-weight: bold;
+}
+
+.produto-card2 .botao-card {
+    background: #a29f9f;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.produto-card2 .botao-card:hover {
+    background-color: #d6b563;
+    transform: scale(1.05);
+}
